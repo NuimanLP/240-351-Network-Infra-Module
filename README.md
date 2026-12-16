@@ -87,3 +87,11 @@
 ├── Doc+Datasheet/          # เอกสารและ Datasheet
 └── Web-login/              # หน้า Web Login (Captive Portal)
 ```
+
+---
+
+## Note on credentials in the configs
+
+These configs come from a university lab project (course 240-351) and are published to show the network design.
+The equipment was shared lab hardware and has since been reset, so the password hashes and the SNMP community string in these files are not used on any live system.
+In a production network these values would be kept out of version control (for example in a secrets manager or vault) and rotated after any exposure.
